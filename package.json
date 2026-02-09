@@ -1,0 +1,14 @@
+{
+  "name": "my_server2",
+  "version": "1.0.0",
+  "description": "Simple Node HTTP CRUD server",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
