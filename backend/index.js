@@ -1,7 +1,7 @@
 const fs = require('fs');
 const http = require('http');
 
-const DATA_FILE = 'data.json';
+const DATA_FILE = 'backend/data.json';
 
 function readData(callback) {
     fs.readFile(DATA_FILE, 'utf-8', (err, data) => {
